@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Oswald', sans-serif;
+}
+
+:root {
+  font-size: 20px;
+}
+
+.container {
+  width: 70%;
+  margin: 50px auto;
+  color: #222;
+}
+
+main button {
+  background-color: rgb(27, 168, 27);
+  border: none;
+  border-radius: 6px;
+  padding: 2px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+main button:hover {
+  background-color: rgb(83, 180, 83);
+}
+
+.icon {
+  width: 24px;
+}
+
+.row {
+  margin-top: 10px;
+}
+
+.flex-row {
+  display: flex;
+  gap: 20%;
+}
+
+main {
+  border: 2px solid #777;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  padding: 20px 70px;
+  font-size: 1rem;
+}
+
+.query-input {
+  width: 90%;
+  font-size: 1rem;
+  padding: 1px 5px;
+  border-radius: 6px;
+}
+
+.res-input, main select {
+  margin-left: 6px;
+  font-size: 0.8rem;
+  padding: 1px 4px;
+  border-radius: 6px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.page-tile {
+  width: 100%;
+  display: flex; 
+  align-items: center;
+  gap: 15px;
+  border: 2px solid #777;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+}
